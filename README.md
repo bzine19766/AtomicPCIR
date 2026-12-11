@@ -8,7 +8,7 @@
 Draft, December 2026 (version 5).
 
 This repository accompanies the follow-up paper. The original PCIR semantics paper has its own
-repository, [`pcir`](https://github.com/bzine19766/pcir); its Isabelle session `MIS_Cover` is
+repository, [`PCIR-Proofs`](https://github.com/bzine19766/PCIR-Proofs); its Isabelle session `MIS_Cover` is
 included here under `isabelle/PCIR_Proofs/` as the parent session.
 
 ## Abstract
