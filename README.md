@@ -1,4 +1,4 @@
-# PCIR: Configuration Quotients and Exact Reductions for Graph Coloring
+# Atomic PCIR: Configuration Quotients and Exact Reductions for Graph Coloring
 
 **Authors**
 
@@ -6,6 +6,10 @@
 - **Jim Woodcock**, University of York, UK (jim.woodcock@york.ac.uk)
 
 Draft, December 2026 (version 5).
+
+This repository accompanies the follow-up paper. The original PCIR semantics paper has its own
+repository, [`pcir`](https://github.com/bzine19766/pcir); its Isabelle session `MIS_Cover` is
+included here under `isabelle/PCIR_Proofs/` as the parent session.
 
 ## Abstract
 
@@ -80,7 +84,7 @@ The paper states no conjecture.
 ## Citation
 
 ```bibtex
-@unpublished{bouneb-woodcock-pcir-quotients,
+@unpublished{bouneb-woodcock-atomicpcir,
   author = {Bouneb, Zine El Abidine and Woodcock, Jim},
   title  = {Configuration Quotients and Exact Reductions for Graph Coloring},
   note   = {Draft, version 5},
