@@ -1,0 +1,7 @@
+Cleaned PCIR_Quotient
+Building MIS_Cover ...
+Finished MIS_Cover (0:00:57 elapsed time)
+Running PCIR_Quotient ...
+Finished PCIR_Quotient (0:01:18 elapsed time)
+0:02:40 elapsed time
+EXIT=0

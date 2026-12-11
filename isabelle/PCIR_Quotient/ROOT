@@ -1,0 +1,37 @@
+session PCIR_Quotient = MIS_Cover +
+  description "Configuration Quotients for Graph Coloring: the quotient principle,
+    Atomic PCIR (reachable states, tree structure, contraction), the projections of
+    Corollary 4.3, Quotient PCIR, distance = chromatic number, minimality, Release PCIR (Section 4.3), the pivot and
+    size rules (Section 5), Algorithm 1 with Theorem 6.1 (exact under any schedule),
+    Theorem layer (Bjoerklund-Husfeldt-Koivisto inclusion-exclusion), the fast zeta transform,
+    the Moon-Moser bound, the state and step counts behind Lawler's bound, and Byskov's
+    Theorem 5 with the step count behind Byskov's bound, and the remaining statements:
+    Props 5.1, 5.4, 5.5, Thm 5.2 (elements), Cor 6.2, Remark 3.4, Props kn and three,
+    and the Paw counts; the claims of the running text (12 optimal colorings of the Paw,
+    the 4 pools of the pivot rule, the 4x4 queen graph, K5 tightness) and the atomic
+    table of Remark 6.2."
+  options [document = false, timeout = 1200]
+  sessions
+    "HOL-Library"
+  theories
+    Quotient_Principle
+    Atomic_PCIR
+    Quotient_PCIR
+    Exact_Reductions
+    Zeta_Transform
+    Release_PCIR
+    Layer_BHK
+    Moon_Moser
+    Byskov
+    Minor_Reductions
+    Minor_PCIR
+    Paw_Quotient
+    Broom
+    Text_Examples
+    K5_Tight
+    Branch_Bound
+    Atomic_Table
+
+
+
+
