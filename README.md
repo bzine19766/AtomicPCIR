@@ -35,9 +35,11 @@ sets; branch and bound.
 
 ## Repository layout
 
+This repository holds the Isabelle/HOL proofs and the Python program. The paper itself (LaTeX
+and PDF) is not included.
+
 | Folder | Contents |
 |---|---|
-| [`paper/`](paper) | LaTeX source and compiled PDF. Self-contained: run `pdflatex` three times. |
 | [`isabelle/PCIR_Proofs/`](isabelle/PCIR_Proofs) | Session `MIS_Cover`: the PCIR semantics (earlier paper). |
 | [`isabelle/PCIR_Quotient/`](isabelle/PCIR_Quotient) | Session `PCIR_Quotient`: the results of this paper (parent `MIS_Cover`). Its README maps each theory to the paper. |
 | [`program/`](program) | `atomic_pcir.py`, which produces every number in Section 8 (Python 3.10+, no dependencies). |
