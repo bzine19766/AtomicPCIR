@@ -91,3 +91,7 @@ The paper states no conjecture.
   year   = {2026}
 }
 ```
+
+## License
+
+MIT License, see [`LICENSE`](LICENSE). Copyright (c) 2026 Zine El Abidine Bouneb and Jim Woodcock.
